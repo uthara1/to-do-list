@@ -1,0 +1,17 @@
+{% extends 'blank_layout.html' %}
+{% block content %}
+<h1>list</h1>
+<table>
+   <tr><th>note</th><th>time</th><th>status</th><th>edit/delete</th></tr>
+{% for to_do_list in lists%}
+<tr>
+    
+<td><h2>{{to_do_list.note}}</h2></td>
+<td><h2>{{to_do_list.time}}</h2></td>
+<td><h2>{{to_do_list.status}}</h2></td>
+<td><a href="{% url 'edit' to_do_list.pk %}">edit</a>/<a href="{% url 'delete' to_do_list.pk %}">delete</a></td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
+

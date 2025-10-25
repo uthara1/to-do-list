@@ -1,0 +1,22 @@
+{% for TO_DO_LIST in list%}
+<h1>Title:{{TO_DO_LIST.title}}</h1>
+<h2>create:{{TO_DO_LIST.subtitle}}</h2>
+<h2>edit:{{TO_DO_LIST.subtitle2}}</h2>
+<h2>list:{{TO_DO_LIST.subtitle3}}</h2>
+{% if success%}
+<p>successfull</p>
+{% else %}
+<p>not successfull</p>
+{% endif %}
+{% endfor %}
+
+
+
+
+
+
+
+
+
+
+
